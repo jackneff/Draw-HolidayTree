@@ -27,7 +27,7 @@ foreach ($i in (1..$TreeHeight)) {
 
 # draw sign
 $DashedLine
-Write-Host $MessageDecoded -ForegroundColor Red
+Write-Host $Message -ForegroundColor Red
 $DashedLine
 
 $NewLine
