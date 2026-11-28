@@ -10,7 +10,7 @@ param (
     [string]$NewLine = "`n"
 )
 $Star = [char]::ConvertFromUtf32($StarUtf32)
-$DashedLine = "-" * $MessageDecoded.Length
+$DashedLine = "-" * $Message.Length
 Clear-Host
 $NewLine
 
