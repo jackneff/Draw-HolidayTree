@@ -1,3 +1,5 @@
+# Uglified and encoded version
+
 $x, $h, $c, $s, $m, $n = 7, 4, "#", 0x1F31F, "SGFwcHkgSG9saWRheXMh", "`n"
 $e = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($m))
 $l = "-" * $e.length

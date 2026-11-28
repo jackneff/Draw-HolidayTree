@@ -1,3 +1,6 @@
+# Draws a tree and sends a greeting in powershell console
+# If you run in vscode there's a bonus
+
 param (
     [int]$StartXPos = 7,
     [int]$TreeHeight = 4,
